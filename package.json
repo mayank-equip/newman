@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "newman": "newman"
+  },
+  "dependencies": {
+    "newman": "^6.2.0",
+    "newman-reporter-htmlextra": "^1.23.1"
+  }
+}
